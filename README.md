@@ -1,5 +1,9 @@
 # Chairside
 
+**Created and maintained by [Sergio Rodriguez (SSH-PuR66)](https://github.com/SSH-PuR66).**
+
+**A practice workflow, made inspectable.** Start with the calculator assumptions, then trace a workflow into its downloadable JSON. [Calculator tests](tests/) · [Build contract](scripts/) · [Workflow templates](templates/).
+
 A static dental workflow prototype by Sergio Rodriguez. Explore an assumptions-based calculator, inspect three workflow graphs, and download their example JSON.
 
 [Live demo](https://chairside-demo-dac.pages.dev/) · [Source](https://github.com/SSH-PuR66/chairside) · [GitHub Pages edition](https://github.com/SSH-PuR66/chairside-pages)
